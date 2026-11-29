@@ -25,5 +25,5 @@ When I'm not coding, you can find me:
 ---
 ### 💡 Quote of the Day
 
- High thoughts must have high language. – Aristophanes
+ My definition of success is control. – Kenneth Branagh
 
