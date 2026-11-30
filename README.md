@@ -25,5 +25,5 @@ When I'm not coding, you can find me:
 ---
 ### 💡 Quote of the Day
 
- My definition of success is control. – Kenneth Branagh
+ One never does wrong by doing right. – Norman Vincent Peale
 
