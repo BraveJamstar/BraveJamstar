@@ -25,5 +25,5 @@ When I'm not coding, you can find me:
 ---
 ### 💡 Quote of the Day
 
- He who knows how to wait need make no concessions. – Sigmund Freud
+ Absurdity is the ecstasy of intellectualism. – Criss Jami
 
