@@ -25,5 +25,5 @@ When I'm not coding, you can find me:
 ---
 ### 💡 Quote of the Day
 
- From morning till night, we should never rely on a single thing. – Huang Po
+ A leader leads by example, not by force. – Sun Tzu
 
