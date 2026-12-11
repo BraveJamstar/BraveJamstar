@@ -25,5 +25,5 @@ When I'm not coding, you can find me:
 ---
 ### 💡 Quote of the Day
 
- It's much better to do good in a way that no one knows anything about it. – Leo Tolstoy
+ Nothing is really work unless you would rather be doing something else. – James Matthew Barrie
 
