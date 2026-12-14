@@ -25,5 +25,5 @@ When I'm not coding, you can find me:
 ---
 ### 💡 Quote of the Day
 
- To become what you are not, behave as you do not. – T.S. Eliot
+ A goal is a dream with a deadline. – Napoleon Hill
 
