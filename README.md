@@ -25,5 +25,5 @@ When I'm not coding, you can find me:
 ---
 ### 💡 Quote of the Day
 
- A goal is a dream with a deadline. – Napoleon Hill
+ You are not only responsible for what you say, but also for what you do not say. – Martin Luther
 
