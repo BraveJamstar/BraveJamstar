@@ -25,5 +25,5 @@ When I'm not coding, you can find me:
 ---
 ### 💡 Quote of the Day
 
- Others have seen what is and asked why. I have seen what could be and asked why not – Pablo Picasso
+ Health is the greatest of all possessions. – Jonathan Swift
 
