@@ -25,5 +25,5 @@ When I'm not coding, you can find me:
 ---
 ### 💡 Quote of the Day
 
- We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop. – Mother Teresa
+ Facts are the enemy of truth. – Miguel de Cervantes
 
