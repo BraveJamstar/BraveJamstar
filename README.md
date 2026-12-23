@@ -25,5 +25,5 @@ When I'm not coding, you can find me:
 ---
 ### 💡 Quote of the Day
 
- Facts are the enemy of truth. – Miguel de Cervantes
+ You are not only responsible for what you say, but also for what you do not say. – Martin Luther
 
