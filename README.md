@@ -25,5 +25,5 @@ When I'm not coding, you can find me:
 ---
 ### 💡 Quote of the Day
 
- In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists. – Eric Hoffer
+ Change is hardest at the beginning, messiest in the middle and best at the end. – Robin Sharma
 
