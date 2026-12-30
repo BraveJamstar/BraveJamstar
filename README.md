@@ -25,5 +25,5 @@ When I'm not coding, you can find me:
 ---
 ### 💡 Quote of the Day
 
- The difference between winning and losing is most often not quitting. – Walt Disney
+ Failure is feedback. Learn from it and move on. – Jack Butcher
 
