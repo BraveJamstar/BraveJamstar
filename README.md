@@ -25,5 +25,5 @@ When I'm not coding, you can find me:
 ---
 ### 💡 Quote of the Day
 
- Most people achieved their greatest success one step beyond what looked like their greatest failure. – Brian Tracy
+ The less people know, the more stubbornly they know it. – Osho
 
